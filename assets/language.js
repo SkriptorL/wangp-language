@@ -49,7 +49,7 @@
  const originals=new WeakMap(), roots=new Set(), frames=new WeakSet();
  const pending=new Set();let timer=null,observer;
  const frameOwners=new WeakMap(),styledRoots=new WeakSet(),documentLanguages=new WeakMap();
- const captionStyles='.wl-dropdown-host{position:relative}.wl-dropdown-caption{position:absolute;left:0;right:24px;top:50%;transform:translateY(-50%);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;pointer-events:none;font:inherit;color:var(--input-text-color,inherit)}.wl-dropdown-caption[hidden]{display:none}.wl-dropdown-translated{color:transparent!important}.wangp-model-selector-tool[data-wl-tooltip]::after{content:attr(data-wl-tooltip)!important}.progress-model[data-wl-model]>span{display:none}.progress-model[data-wl-model]::after{content:attr(data-wl-model)}';
+ const captionStyles='.wl-dropdown-host{position:relative}.wl-dropdown-caption{position:absolute;left:0;right:24px;top:50%;transform:translateY(-50%);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;pointer-events:none;font:inherit;color:var(--input-text-color,inherit)}.wl-dropdown-caption[hidden]{display:none}.wl-dropdown-translated{color:transparent!important}.wangp-model-selector-tool[data-wl-tooltip]::after{content:attr(data-wl-tooltip)!important}.progress-model[data-wl-model]>span{display:none!important}.progress-model[data-wl-model]::after{content:attr(data-wl-model)}';
  function addStyles(root){
   if(styledRoots.has(root))return;styledRoots.add(root);
   const doc=root.nodeType===9?root:root.ownerDocument;
