@@ -3,7 +3,7 @@
 Multilingual interface for WanGP with eight languages, versioned catalogs,
 a translation editor and files prepared for Weblate.
 
-**Plugin 0.2.0 · tested with WanGP 19.292.**
+**Plugin 0.2.1 · tested with WanGP 21.01.**
 
 [Guía en español](README.es.md) · [Releases](https://github.com/SkriptorL/wangp-language/releases) · [Report a translation issue](https://github.com/SkriptorL/wangp-language/issues/new/choose)
 
@@ -17,11 +17,18 @@ The plugin and WanGP have separate version numbers.
 
 | Plugin version | Tested WanGP | Declared minimum | Other WanGP versions |
 | --- | --- | --- | --- |
+| 0.2.1 | 21.01 | 19.292 | All other versions: unverified for this release |
 | 0.2.0 | 19.292 | 19.292 | Older and newer versions: unverified |
 
 The `wan2gp_version` field in `plugin_info.json` declares a minimum of 19.292
 for WanGP's plugin manager. It does **not** certify compatibility with every
-later WanGP version. **19.292 is the only version tested for this release.**
+later WanGP version. **21.01 is the only version tested for 0.2.1.** The 0.2.0
+test on 19.292 is historical; it does not certify 0.2.1 on that version.
+
+See the [21.01 test report](docs/compatibility-21.01.md) for the exact upstream
+commit, checks and limits. This release adds 57 source phrases across all eight
+catalogs (5,405 entries each), including cache, performance and Deepy skill
+controls. Newly added long guides and unrecognized strings can still use English.
 
 Check this table and the release notes when updating WanGP. Support will be
 recorded as newer versions are tested; catalog or interface adjustments may be
@@ -37,7 +44,7 @@ Install directly from WanGP's application and plugin manager:
 3. Paste `https://github.com/SkriptorL/wangp-language` into **GitHub URL**.
 4. Click **Download and install from URL** and wait for installation to finish.
 5. Find **WanGP Languages**, enable it and restart WanGP.
-6. Open **More apps → Languages**, choose your language and return to the generator.
+6. Open **Languages** in the app bar (under **More apps** in older layouts), choose your language and return to the generator.
 
 ![Install from URL in WanGP's application and plugin manager](docs/images/install-from-url-en.jpg)
 
@@ -54,9 +61,28 @@ For manual installation, put the repository contents in
 `plugin_info.json` must be at the root of that folder. Back up any local changes
 before replacing an existing installation.
 
+## Updates and new-version notices
+
+WanGP 21.01 provides the update controls in **Apps & PlugIn Manager**:
+
+1. Click **Check for Updates** to fetch the latest plugin metadata.
+2. The **WanGP Languages** card displays **New version ... is available !**
+   when it finds a newer release.
+3. Click **Update** on that card, restart WanGP and reload the browser page.
+
+This also upgrades 0.2.0 installations made with **Install from URL**. That
+installation method creates the Git checkout needed by WanGP's updater.
+Manually copied ZIP installations may be detectable but cannot use Git Update;
+back up file edits and exported corrections, then install from the repository
+URL (or update the files manually). Browser corrections remain separate.
+
+The plugin declares its repository URL and version for WanGP's native checker.
+It does not add background network polling, automatic installation or popups.
+The notice appears after WanGP checks for updates; it is not a continuous alert.
+
 ## Usage
 
-Open **More apps → Languages**, select your preferred language and return to
+Open **Languages** in the app bar (or **More apps → Languages**), select your preferred language and return to
 your work. The choice is remembered for that browser and WanGP address. There
 is no floating language selector, and the Languages section does not open
 automatically on startup.

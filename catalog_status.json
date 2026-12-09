@@ -1,48 +1,48 @@
 {
-  "version": "0.2.0",
-  "wangp": "19.292",
-  "source_entries": 5348,
+  "version": "0.2.1",
+  "wangp": "21.01",
+  "source_entries": 5405,
   "status": "public release; linguistic review open",
   "human_language_review": "pending",
   "languages": {
     "es": {
-      "populated": 5348,
+      "populated": 5405,
       "missing": 0,
       "invalid_placeholders": 0,
       "identical_to_source": 363
     },
     "ca": {
-      "populated": 5348,
+      "populated": 5405,
       "missing": 0,
       "invalid_placeholders": 0,
       "identical_to_source": 379
     },
     "fr": {
-      "populated": 5348,
+      "populated": 5405,
       "missing": 0,
       "invalid_placeholders": 0,
       "identical_to_source": 420
     },
     "it": {
-      "populated": 5348,
+      "populated": 5405,
       "missing": 0,
       "invalid_placeholders": 0,
       "identical_to_source": 424
     },
     "de": {
-      "populated": 5348,
+      "populated": 5405,
       "missing": 0,
       "invalid_placeholders": 0,
       "identical_to_source": 426
     },
     "ru": {
-      "populated": 5348,
+      "populated": 5405,
       "missing": 0,
       "invalid_placeholders": 0,
       "identical_to_source": 350
     },
     "zh-Hans": {
-      "populated": 5348,
+      "populated": 5405,
       "missing": 0,
       "invalid_placeholders": 0,
       "identical_to_source": 254

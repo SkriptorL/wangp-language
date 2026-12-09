@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "pluginVersion": "0.2.1",
+      "testedWanGP": [
+        "21.01"
+      ],
+      "testedWanGPCommit": "58c475d3f6b97bc7d1cc31c12b58a9091423954c",
+      "declaredMinimumWanGP": "19.292",
+      "olderWanGP": "unverified for this release",
+      "newerWanGP": "unverified",
+      "testedOn": "2026-12-09",
+      "report": "docs/compatibility-21.01.md"
+    },
+    {
       "pluginVersion": "0.2.0",
       "testedWanGP": [
         "19.292"

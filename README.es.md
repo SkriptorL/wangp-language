@@ -1,6 +1,6 @@
 # WanGP Languages
 
-Plugin de idiomas para WanGP. Versión **0.2.0**, primera versión pública.
+Plugin de idiomas para WanGP. Versión **0.2.1**, comprobada con WanGP **21.01**.
 
 [English guide](README.md)
 
@@ -10,20 +10,46 @@ WanGP todavía no se ha solicitado ni aprobado.
 
 ## Compatibilidad con WanGP
 
-**Plugin 0.2.0 · probado con WanGP 19.292.** Son dos números de versión distintos.
+**Plugin 0.2.1 · probado con WanGP 21.01.** Son dos números de versión distintos.
 
 | Versión del plugin | WanGP probado | Mínimo declarado | Otras versiones de WanGP |
 | --- | --- | --- | --- |
+| 0.2.1 | 21.01 | 19.292 | Todas las demás: no verificadas para esta entrega |
 | 0.2.0 | 19.292 | 19.292 | Anteriores y posteriores: no verificadas |
 
 El campo `wan2gp_version` de `plugin_info.json` declara el mínimo 19.292 para el
 gestor de plugins. Este requisito **no certifica compatibilidad con todas las
-versiones posteriores**. La única versión probada de esta entrega es 19.292.
+versiones posteriores**. La única versión probada de 0.2.1 es 21.01.
+La prueba de 0.2.0 con 19.292 es histórica y no certifica 0.2.1 en esa versión.
+
+El [informe de compatibilidad con 21.01](docs/compatibility-21.01.md) recoge el
+commit exacto, las comprobaciones y sus límites. Esta entrega añade 57 frases
+a los ocho catálogos (5.405 entradas por idioma), incluidos controles de caché,
+rendimiento y habilidades de Deepy. Algunas guías largas nuevas y frases no
+reconocidas todavía pueden aparecer en inglés.
 
 Al actualizar WanGP, comprueba esta tabla y las notas de la versión del plugin.
 Las nuevas versiones se incorporarán cuando se prueben; pueden requerir ajustes
 en los textos o en la interfaz. Cada entrega conservará su versión probada en
 las notas de lanzamiento y en [compatibility.json](compatibility.json).
+
+## Actualizaciones y avisos de nuevas versiones
+
+En WanGP 21.01, abre **Gestor de aplicaciones y plugins**:
+
+1. Pulsa **Comprobar actualizaciones**.
+2. La ficha de **WanGP Languages** mostrará un aviso si hay una versión más reciente.
+3. Pulsa **Actualizar**, reinicia WanGP y recarga la página del navegador.
+
+Esto también permite pasar de 0.2.0 a 0.2.1 si instalaste con **Instalar desde URL**.
+Ese método crea la copia Git que necesita el actualizador. Una instalación
+copiada manualmente desde un ZIP puede detectar versiones, pero no actualizarse
+con Git: guarda tus cambios de archivos y exporta las correcciones antes de
+instalar desde la URL del repositorio, o sustituye los archivos manualmente.
+
+El plugin declara su URL y versión para el comprobador de WanGP. No añade
+consultas en segundo plano, instalaciones automáticas ni ventanas emergentes.
+El aviso aparece después de comprobar actualizaciones; no es una alerta continua.
 
 ## Uso
 
@@ -83,7 +109,7 @@ Se instala desde el propio gestor de WanGP, en la sección que muestra esta capt
 3. Pega `https://github.com/SkriptorL/wangp-language` en **URL de GitHub**.
 4. Pulsa **Descargar e instalar desde URL** y espera a que termine.
 5. Busca **WanGP Languages**, pulsa **Activar** y reinicia WanGP.
-6. Abre **Más aplicaciones → Idiomas**, elige tu idioma y vuelve al generador.
+6. Abre **Idiomas** en la barra de aplicaciones (en diseños anteriores, **Más aplicaciones → Idiomas**), elige tu idioma y vuelve al generador.
 
 No hace falta descargar un ZIP ni copiar archivos a mano.
 Las versiones posteriores se podrán obtener con **Actualizar** en la ficha del
