@@ -988,5 +988,536 @@
     "Mehrsprachige Oberfläche für WanGP. Mit WanGP 19.292 getestet. Acht Sprachen, versionierte Kataloge, ein Übersetzungseditor und für Weblate vorbereitete Dateien.",
     "Многоязычный интерфейс WanGP. Проверен с WanGP 19.292. Восемь языков, каталоги с версиями, редактор переводов и файлы, подготовленные для Weblate.",
     "WanGP 多语言界面。已在 WanGP 19.292 上测试。提供八种语言、带版本的语言目录、翻译编辑器及为 Weblate 准备的文件。"
+  ],
+  "Unload": [
+    "Liberar",
+    "Descarregar",
+    "Désinstaller",
+    "Smonta",
+    "Entladen",
+    "Снять",
+    "卸载"
+  ],
+  "Upload": [
+    "Subir archivo",
+    "Pujar",
+    "Importer",
+    "Carica",
+    "Hochladen",
+    "Загрузить",
+    "上传"
+  ],
+  "Automatic Cache Cleanup": [
+    "Limpieza automática de caché",
+    "Neteja automàtica de la memòria cau",
+    "Nettoyage automatique du cache",
+    "Pulizia automatica della cache",
+    "Automatische Cache-Bereinigung",
+    "Автоматическая очистка кэша",
+    "自动清理缓存"
+  ],
+  "Cache Usage": [
+    "Uso de caché",
+    "Ús de la memòria cau",
+    "Utilisation du cache",
+    "Utilizzo della cache",
+    "Cache-Belegung",
+    "Использование кэша",
+    "缓存使用量"
+  ],
+  "Check Cache Size": [
+    "Comprobar tamaño de caché",
+    "Comprova la mida de la memòria cau",
+    "Vérifier la taille du cache",
+    "Controlla dimensione della cache",
+    "Cache-Größe prüfen",
+    "Проверить размер кэша",
+    "检查缓存大小"
+  ],
+  "Clear Cache Now": [
+    "Limpiar caché ahora",
+    "Neteja la memòria cau ara",
+    "Vider le cache maintenant",
+    "Svuota la cache ora",
+    "Cache jetzt leeren",
+    "Очистить кэш сейчас",
+    "立即清理缓存"
+  ],
+  "Gradio Media Cache": [
+    "Caché multimedia de Gradio",
+    "Memòria cau multimèdia de Gradio",
+    "Cache multimédia de Gradio",
+    "Cache multimediale di Gradio",
+    "Gradio-Mediencache",
+    "Медиакэш Gradio",
+    "Gradio 媒体缓存"
+  ],
+  "Gradio cache folder: {0}": [
+    "Carpeta de caché de Gradio: {0}",
+    "Carpeta de memòria cau de Gradio: {0}",
+    "Dossier du cache Gradio : {0}",
+    "Cartella della cache Gradio: {0}",
+    "Gradio-Cache-Ordner: {0}",
+    "Папка кэша Gradio: {0}",
+    "Gradio 缓存文件夹：{0}"
+  ],
+  "Background Remover": [
+    "Eliminador de fondos",
+    "Eliminador de fons",
+    "Suppression de l’arrière-plan",
+    "Rimozione dello sfondo",
+    "Hintergrundentfernung",
+    "Удаление фона",
+    "背景移除"
+  ],
+  "Image Preprocessors": [
+    "Preprocesadores de imagen",
+    "Preprocessadors d'imatge",
+    "Préprocesseurs d’image",
+    "Preprocessori di immagini",
+    "Bildvorverarbeitung",
+    "Предобработка изображений",
+    "图像预处理器"
+  ],
+  "Deepy / Prompt Enhancer": [
+    "Deepy / Mejorador de prompts",
+    "Deepy / Millorador de prompts",
+    "Deepy / Amélioration des prompts",
+    "Deepy / Miglioramento dei prompt",
+    "Deepy / Prompt-Verbesserung",
+    "Deepy / Улучшение промптов",
+    "Deepy / 提示词增强"
+  ],
+  "Deepy / Prompt Enhancer LLM Engine": [
+    "Motor LLM de Deepy / Mejorador de prompts",
+    "Motor LLM de Deepy / Millorador de prompts",
+    "Moteur LLM de Deepy / Amélioration des prompts",
+    "Motore LLM di Deepy / Miglioramento dei prompt",
+    "LLM-Engine für Deepy / Prompt-Verbesserung",
+    "Движок LLM для Deepy / улучшения промптов",
+    "Deepy / 提示词增强 LLM 引擎"
+  ],
+  "Local model used to power Deepy / Prompt Enhancer": [
+    "Modelo local utilizado por Deepy / Mejorador de prompts",
+    "Model local utilitzat per Deepy / Millorador de prompts",
+    "Modèle local utilisé par Deepy / Amélioration des prompts",
+    "Modello locale utilizzato da Deepy / Miglioramento dei prompt",
+    "Lokales Modell für Deepy / Prompt-Verbesserung",
+    "Локальная модель для Deepy / улучшения промптов",
+    "Deepy / 提示词增强使用的本地模型"
+  ],
+  "Direct Checkpoint Reads": [
+    "Lectura directa de checkpoints",
+    "Lectura directa de checkpoints",
+    "Lecture directe des checkpoints",
+    "Lettura diretta dei checkpoint",
+    "Direktes Lesen von Checkpoints",
+    "Прямое чтение чекпойнтов",
+    "直接读取模型权重文件"
+  ],
+  "Faster CPU Experts": [
+    "Expertos más rápidos en CPU",
+    "Experts més ràpids a la CPU",
+    "Experts plus rapides sur CPU",
+    "Esperti più veloci sulla CPU",
+    "Schnellere CPU-Experten",
+    "Ускорение экспертов на CPU",
+    "加速 CPU 专家计算"
+  ],
+  "Hardware Video Encoding": [
+    "Codificación de vídeo por hardware",
+    "Codificació de vídeo per maquinari",
+    "Encodage vidéo matériel",
+    "Codifica video hardware",
+    "Hardware-Videokodierung",
+    "Аппаратное кодирование видео",
+    "硬件视频编码"
+  ],
+  "Keep Loras Loaded Between Tasks": [
+    "Mantener los LoRA cargados entre tareas",
+    "Mantén els LoRA carregats entre tasques",
+    "Garder les LoRA chargés entre les tâches",
+    "Mantieni i LoRA caricati tra le attività",
+    "LoRAs zwischen Aufgaben geladen lassen",
+    "Сохранять LoRA загруженными между задачами",
+    "在任务之间保留已加载的 LoRA"
+  ],
+  "Keep Models in VRAM Between Samples and Tasks (Experimental)": [
+    "Mantener los modelos en VRAM entre muestras y tareas (experimental)",
+    "Mantén els models a la VRAM entre mostres i tasques (experimental)",
+    "Garder les modèles en VRAM entre les échantillons et les tâches (expérimental)",
+    "Mantieni i modelli in VRAM tra i campioni e le attività (sperimentale)",
+    "Modelle zwischen Samples und Aufgaben im VRAM behalten (experimentell)",
+    "Сохранять модели в VRAM между образцами и задачами (экспериментально)",
+    "在样本和任务之间将模型保留在显存中（实验性）"
+  ],
+  "New Skill": [
+    "Nueva habilidad",
+    "Habilitat nova",
+    "Nouvelle compétence",
+    "Nuova abilità",
+    "Neue Fähigkeit",
+    "Новый навык",
+    "新建技能"
+  ],
+  "Edit Skill": [
+    "Editar habilidad",
+    "Edita l'habilitat",
+    "Modifier la compétence",
+    "Modifica abilità",
+    "Fähigkeit bearbeiten",
+    "Изменить навык",
+    "编辑技能"
+  ],
+  "Save Skill": [
+    "Guardar habilidad",
+    "Desa l'habilitat",
+    "Enregistrer la compétence",
+    "Salva abilità",
+    "Fähigkeit speichern",
+    "Сохранить навык",
+    "保存技能"
+  ],
+  "Delete Skill": [
+    "Eliminar habilidad",
+    "Suprimeix l'habilitat",
+    "Supprimer la compétence",
+    "Elimina abilità",
+    "Fähigkeit löschen",
+    "Удалить навык",
+    "删除技能"
+  ],
+  "Cancel Editing": [
+    "Cancelar edición",
+    "Cancel·la l'edició",
+    "Annuler les modifications",
+    "Annulla modifiche",
+    "Bearbeitung abbrechen",
+    "Отменить редактирование",
+    "取消编辑"
+  ],
+  "Skill": [
+    "Habilidad",
+    "Habilitat",
+    "Compétence",
+    "Abilità",
+    "Fähigkeit",
+    "Навык",
+    "技能"
+  ],
+  "Skills": [
+    "Habilidades",
+    "Habilitats",
+    "Compétences",
+    "Abilità",
+    "Fähigkeiten",
+    "Навыки",
+    "技能"
+  ],
+  "Replace an Installed Skill of the Same Name": [
+    "Reemplazar una habilidad instalada con el mismo nombre",
+    "Substitueix una habilitat instal·lada amb el mateix nom",
+    "Remplacer une compétence installée portant le même nom",
+    "Sostituisci un'abilità installata con lo stesso nome",
+    "Installierte Fähigkeit mit gleichem Namen ersetzen",
+    "Заменить установленный навык с тем же именем",
+    "替换已安装的同名技能"
+  ],
+  "Save Videos in the Background": [
+    "Guardar vídeos en segundo plano",
+    "Desa els vídeos en segon pla",
+    "Enregistrer les vidéos en arrière-plan",
+    "Salva i video in background",
+    "Videos im Hintergrund speichern",
+    "Сохранять видео в фоновом режиме",
+    "在后台保存视频"
+  ],
+  "Purge Triton Cache on Next Start": [
+    "Vaciar la caché de Triton al iniciar de nuevo",
+    "Buida la memòria cau de Triton al proper inici",
+    "Vider le cache Triton au prochain démarrage",
+    "Svuota la cache Triton al prossimo avvio",
+    "Triton-Cache beim nächsten Start leeren",
+    "Очистить кэш Triton при следующем запуске",
+    "下次启动时清理 Triton 缓存"
+  ],
+  "Smart Inputs Chunker (much lower VRAM for long videos and large images)": [
+    "División inteligente de entradas (mucha menos VRAM para vídeos largos e imágenes grandes)",
+    "Divisió intel·ligent d'entrades (molta menys VRAM per a vídeos llargs i imatges grans)",
+    "Découpage intelligent des entrées (bien moins de VRAM pour les longues vidéos et les grandes images)",
+    "Suddivisione intelligente degli input (molta meno VRAM per video lunghi e immagini grandi)",
+    "Intelligente Aufteilung der Eingaben (viel weniger VRAM für lange Videos und große Bilder)",
+    "Умное разбиение входных данных (значительно меньше VRAM для длинных видео и больших изображений)",
+    "智能输入分块（长视频和大图像所需显存显著减少）"
+  ],
+  "Use Precise Attention for the First Denoising Step and First Block": [
+    "Usar atención precisa en el primer paso de eliminación de ruido y en el primer bloque",
+    "Utilitza atenció precisa al primer pas d'eliminació de soroll i al primer bloc",
+    "Utiliser une attention précise pour la première étape de débruitage et le premier bloc",
+    "Usa attenzione precisa per il primo passo di denoising e il primo blocco",
+    "Präzise Attention für den ersten Entrauschungsschritt und den ersten Block verwenden",
+    "Использовать точное внимание на первом шаге удаления шума и в первом блоке",
+    "在第一个去噪步骤和第一个模块中使用精确注意力"
+  ],
+  "Uncensored": [
+    "Sin censura",
+    "Sense censura",
+    "Sans censure",
+    "Senza censura",
+    "Unzensiert",
+    "Без цензуры",
+    "无审查"
+  ],
+  "On: always kept": [
+    "Activado: conservar siempre",
+    "Activat: conserva sempre",
+    "Activé : toujours conserver",
+    "Attivo: mantieni sempre",
+    "Ein: immer behalten",
+    "Вкл.: всегда сохранять",
+    "开启：始终保留"
+  ],
+  "Off: loaded again for each task": [
+    "Desactivado: volver a cargar en cada tarea",
+    "Desactivat: torna a carregar a cada tasca",
+    "Désactivé : recharger à chaque tâche",
+    "Disattivo: ricarica per ogni attività",
+    "Aus: für jede Aufgabe erneut laden",
+    "Выкл.: загружать заново для каждой задачи",
+    "关闭：每个任务重新加载"
+  ],
+  "Auto: kept while at least 10% of the RAM is free": [
+    "Automático: conservar mientras quede al menos un 10 % de RAM libre",
+    "Automàtic: conserva mentre quedi almenys un 10 % de RAM lliure",
+    "Auto : conserver tant qu’au moins 10 % de la RAM est libre",
+    "Auto: mantieni finché almeno il 10% della RAM è libera",
+    "Auto: behalten, solange mindestens 10 % RAM frei sind",
+    "Авто: сохранять, пока свободно не менее 10 % RAM",
+    "自动：至少有 10% 空闲内存时保留"
+  ],
+  "Off: always through the system's file cache": [
+    "Desactivado: usar siempre la caché de archivos del sistema",
+    "Desactivat: utilitza sempre la memòria cau de fitxers del sistema",
+    "Désactivé : toujours utiliser le cache de fichiers du système",
+    "Disattivo: usa sempre la cache dei file di sistema",
+    "Aus: immer über den Datei-Cache des Systems",
+    "Выкл.: всегда через файловый кэш системы",
+    "关闭：始终使用系统文件缓存"
+  ],
+  "Always: every weight, on every drive (lowest RAM use)": [
+    "Siempre: todos los pesos, en todas las unidades (menor uso de RAM)",
+    "Sempre: tots els pesos, a totes les unitats (menys ús de RAM)",
+    "Toujours : tous les poids, sur tous les disques (utilisation minimale de RAM)",
+    "Sempre: tutti i pesi, su ogni unità (minimo uso di RAM)",
+    "Immer: alle Gewichte auf allen Laufwerken (geringster RAM-Verbrauch)",
+    "Всегда: все веса на всех дисках (минимум RAM)",
+    "始终：所有驱动器上的全部权重（内存占用最低）"
+  ],
+  "Auto - Cache First: direct only for what RAM cannot keep (fastest later loads)": [
+    "Automático - Priorizar caché: lectura directa solo si no cabe en RAM (recargas más rápidas)",
+    "Automàtic - Prioritza la memòria cau: lectura directa només si no cap a la RAM (recàrregues més ràpides)",
+    "Auto - Priorité au cache : lecture directe uniquement si la RAM ne suffit pas (rechargements plus rapides)",
+    "Auto - Priorità alla cache: lettura diretta solo se la RAM non basta (ricaricamenti più rapidi)",
+    "Auto - Cache zuerst: direkt nur, was nicht im RAM bleibt (schnellstes erneutes Laden)",
+    "Авто — сначала кэш: прямое чтение только того, что не помещается в RAM (быстрее повторная загрузка)",
+    "自动 - 缓存优先：仅直接读取内存无法保留的部分（后续加载最快）"
+  ],
+  "Auto - Direct First: also direct for what Reserved RAM keeps (fastest first load)": [
+    "Automático - Priorizar lectura directa: también para lo que conserva la RAM reservada (primera carga más rápida)",
+    "Automàtic - Prioritza la lectura directa: també per al que conserva la RAM reservada (primera càrrega més ràpida)",
+    "Auto - Priorité à la lecture directe : aussi pour ce que garde la RAM réservée (premier chargement plus rapide)",
+    "Auto - Priorità alla lettura diretta: anche per ciò che conserva la RAM riservata (primo caricamento più rapido)",
+    "Auto - Direkt zuerst: auch für Daten im reservierten RAM (schnellstes erstes Laden)",
+    "Авто — сначала прямое чтение: также для данных в зарезервированной RAM (быстрее первая загрузка)",
+    "自动 - 直读优先：预留内存保留的部分也直接读取（首次加载最快）"
+  ],
+  "Auto - All the VRAM that other programs leave free": [
+    "Automático - Toda la VRAM que dejen libre otros programas",
+    "Automàtic - Tota la VRAM que deixin lliure altres programes",
+    "Auto - Toute la VRAM laissée libre par les autres programmes",
+    "Auto - Tutta la VRAM lasciata libera dagli altri programmi",
+    "Auto - Gesamter von anderen Programmen freigelassener VRAM",
+    "Авто — вся VRAM, свободная от других программ",
+    "自动 - 使用其他程序未占用的全部显存"
+  ],
+  "Up to 1/2 of the VRAM - Medium": [
+    "Hasta 1/2 de la VRAM - Intermedio",
+    "Fins a 1/2 de la VRAM - Mitjà",
+    "Jusqu’à 1/2 de la VRAM - Moyen",
+    "Fino a 1/2 della VRAM - Medio",
+    "Bis zu 1/2 des VRAM - Mittel",
+    "До 1/2 VRAM — средний вариант",
+    "最多 1/2 显存 - 中等"
+  ],
+  "Up to 1/3 of the VRAM - Slowest, Lowest Quality": [
+    "Hasta 1/3 de la VRAM - Más lento, menor calidad",
+    "Fins a 1/3 de la VRAM - Més lent, menys qualitat",
+    "Jusqu’à 1/3 de la VRAM - Le plus lent, qualité la plus basse",
+    "Fino a 1/3 della VRAM - Più lento, qualità minima",
+    "Bis zu 1/3 des VRAM - Am langsamsten, niedrigste Qualität",
+    "До 1/3 VRAM — медленнее всего, минимальное качество",
+    "最多 1/3 显存 - 最慢、质量最低"
+  ],
+  "Up to 3/4 of the VRAM - Fastest, Best Quality": [
+    "Hasta 3/4 de la VRAM - Más rápido, mejor calidad",
+    "Fins a 3/4 de la VRAM - Més ràpid, millor qualitat",
+    "Jusqu’à 3/4 de la VRAM - Le plus rapide, meilleure qualité",
+    "Fino a 3/4 della VRAM - Più veloce, qualità migliore",
+    "Bis zu 3/4 des VRAM - Am schnellsten, beste Qualität",
+    "До 3/4 VRAM — быстрее всего, лучшее качество",
+    "最多 3/4 显存 - 最快、质量最佳"
+  ],
+  "Configuration is locked by command-line arguments.": [
+    "La configuración está bloqueada por los argumentos de la línea de comandos.",
+    "La configuració està bloquejada pels arguments de la línia d'ordres.",
+    "La configuration est verrouillée par les arguments de la ligne de commande.",
+    "La configurazione è bloccata dagli argomenti della riga di comando.",
+    "Die Konfiguration ist durch Befehlszeilenargumente gesperrt.",
+    "Настройки заблокированы аргументами командной строки.",
+    "配置已被命令行参数锁定。"
+  ],
+  "Could not load the gallery media.": [
+    "No se pudieron cargar los archivos de la galería.",
+    "No s'han pogut carregar els fitxers de la galeria.",
+    "Impossible de charger les médias de la galerie.",
+    "Impossibile caricare i file multimediali della galleria.",
+    "Die Medien der Galerie konnten nicht geladen werden.",
+    "Не удалось загрузить медиафайлы галереи.",
+    "无法加载图库媒体。"
+  ],
+  "Triton cache purge scheduled. Restart WanGP when you are ready.": [
+    "Limpieza de caché de Triton programada. Reinicia WanGP cuando quieras.",
+    "Neteja de la memòria cau de Triton programada. Reinicia WanGP quan vulguis.",
+    "Nettoyage du cache Triton programmé. Redémarrez WanGP quand vous le souhaitez.",
+    "Pulizia della cache Triton programmata. Riavvia WanGP quando vuoi.",
+    "Triton-Cache-Bereinigung geplant. Starte WanGP neu, wenn du bereit bist.",
+    "Очистка кэша Triton запланирована. Перезапустите WanGP, когда будете готовы.",
+    "已安排清理 Triton 缓存。准备好后请重启 WanGP。"
+  ],
+  "Unable to schedule the Triton cache purge: {0}": [
+    "No se pudo programar la limpieza de caché de Triton: {0}",
+    "No s'ha pogut programar la neteja de la memòria cau de Triton: {0}",
+    "Impossible de programmer le nettoyage du cache Triton : {0}",
+    "Impossibile programmare la pulizia della cache Triton: {0}",
+    "Triton-Cache-Bereinigung konnte nicht geplant werden: {0}",
+    "Не удалось запланировать очистку кэша Triton: {0}",
+    "无法安排清理 Triton 缓存：{0}"
+  ],
+  "User Settings": [
+    "Ajustes del usuario",
+    "Ajustos de l'usuari",
+    "Réglages utilisateur",
+    "Impostazioni utente",
+    "Benutzereinstellungen",
+    "Настройки пользователя",
+    "用户设置"
+  ],
+  "Accelerators": [
+    "Aceleradores",
+    "Acceleradors",
+    "Accélérateurs",
+    "Acceleratori",
+    "Beschleuniger",
+    "Ускорители",
+    "加速器"
+  ],
+  "Presets": [
+    "Preajustes",
+    "Preajustos",
+    "Préréglages",
+    "Preimpostazioni",
+    "Voreinstellungen",
+    "Предустановки",
+    "预设"
+  ],
+  "Start with Image": [
+    "Comenzar con imagen",
+    "Comença amb una imatge",
+    "Commencer par une image",
+    "Inizia con un'immagine",
+    "Mit Bild beginnen",
+    "Начать с изображения",
+    "从图像开始"
+  ],
+  "Continue Video": [
+    "Continuar vídeo",
+    "Continua el vídeo",
+    "Continuer la vidéo",
+    "Continua video",
+    "Video fortsetzen",
+    "Продолжить видео",
+    "续接视频"
+  ],
+  "Continue Last Video": [
+    "Continuar el último vídeo",
+    "Continua l'últim vídeo",
+    "Continuer la dernière vidéo",
+    "Continua l'ultimo video",
+    "Letztes Video fortsetzen",
+    "Продолжить последнее видео",
+    "续接上一个视频"
+  ],
+  "Last Video": [
+    "Último vídeo",
+    "Últim vídeo",
+    "Dernière vidéo",
+    "Ultimo video",
+    "Letztes Video",
+    "Последнее видео",
+    "上一个视频"
+  ],
+  "Age-based cleanup runs at startup and every 30 minutes. Cleanup waits for an empty generation queue and keeps uploads from this run.": [
+    "La limpieza por antigüedad se ejecuta al iniciar y cada 30 minutos. Espera a que se vacíe la cola de generación y conserva las cargas de esta sesión.",
+    "La neteja per antiguitat s'executa a l'inici i cada 30 minuts. Espera que la cua de generació estigui buida i conserva els fitxers pujats en aquesta sessió.",
+    "Le nettoyage selon l’ancienneté s’exécute au démarrage puis toutes les 30 minutes. Il attend que la file de génération soit vide et conserve les fichiers importés pendant cette session.",
+    "La pulizia in base all'età viene eseguita all'avvio e ogni 30 minuti. Attende che la coda di generazione sia vuota e conserva i file caricati in questa sessione.",
+    "Die altersbasierte Bereinigung läuft beim Start und alle 30 Minuten. Sie wartet auf eine leere Generierungswarteschlange und behält Uploads dieser Sitzung.",
+    "Очистка по сроку хранения выполняется при запуске и каждые 30 минут. Она ждёт опустошения очереди генерации и сохраняет файлы, загруженные в этом сеансе.",
+    "按保存时间清理会在启动时及每隔 30 分钟执行。清理会等待生成队列为空，并保留本次运行中上传的文件。"
+  ],
+  "Clear Cache Now removes eligible copies of any age. Other apps sharing this cache may need to reload media.": [
+    "Limpiar caché ahora elimina las copias aptas de cualquier antigüedad. Otras aplicaciones que compartan esta caché podrían necesitar recargar los archivos multimedia.",
+    "Neteja la memòria cau ara elimina les còpies aptes de qualsevol antiguitat. Altres aplicacions que comparteixin aquesta memòria cau poden haver de tornar a carregar els fitxers multimèdia.",
+    "Vider le cache maintenant supprime les copies admissibles quel que soit leur âge. Les autres applications partageant ce cache peuvent devoir recharger les médias.",
+    "Svuota la cache ora rimuove le copie idonee di qualsiasi età. Altre app che condividono questa cache potrebbero dover ricaricare i file multimediali.",
+    "Cache jetzt leeren entfernt geeignete Kopien unabhängig vom Alter. Andere Apps, die diesen Cache nutzen, müssen Medien eventuell neu laden.",
+    "Очистить кэш сейчас удаляет подходящие копии любого возраста. Другим приложениям с этим кэшем может потребоваться заново загрузить медиафайлы.",
+    "立即清理缓存会移除所有符合条件的副本，无论保存多久。共享此缓存的其他应用可能需要重新加载媒体。"
+  ],
+  "Choose the model for removing image backgrounds. Downloads on first use. See About for licenses.": [
+    "Elige el modelo para eliminar fondos de imágenes. Se descarga al usarlo por primera vez. Consulta las licencias en Acerca de.",
+    "Tria el model per eliminar fons d'imatges. Es descarrega en el primer ús. Consulta les llicències a Quant a.",
+    "Choisissez le modèle de suppression des arrière-plans. Il se télécharge à la première utilisation. Voir les licences dans À propos.",
+    "Scegli il modello per rimuovere gli sfondi delle immagini. Viene scaricato al primo utilizzo. Consulta le licenze in Informazioni.",
+    "Wähle das Modell zur Hintergrundentfernung. Es wird bei der ersten Verwendung heruntergeladen. Lizenzen findest du unter Info.",
+    "Выберите модель для удаления фона изображений. Она скачивается при первом использовании. Лицензии указаны в разделе «О программе».",
+    "选择用于移除图像背景的模型。首次使用时下载。许可证请参见“关于”。"
+  ],
+  "Gradio stores temporary copies of uploads and media previews on disk. Large videos can fill the cache quickly. Clearing old copies frees space while keeping your saved outputs.": [
+    "Gradio guarda en disco copias temporales de las cargas y vistas previas multimedia. Los vídeos grandes pueden llenar la caché rápidamente. Eliminar copias antiguas libera espacio y conserva los resultados guardados.",
+    "Gradio desa al disc còpies temporals dels fitxers pujats i les previsualitzacions multimèdia. Els vídeos grans poden omplir la memòria cau ràpidament. Eliminar còpies antigues allibera espai i conserva els resultats desats.",
+    "Gradio stocke sur disque des copies temporaires des fichiers importés et des aperçus multimédias. Les grandes vidéos peuvent vite remplir le cache. Supprimer les anciennes copies libère de l’espace tout en conservant vos résultats enregistrés.",
+    "Gradio salva su disco copie temporanee dei file caricati e delle anteprime multimediali. I video grandi possono riempire rapidamente la cache. Rimuovere le vecchie copie libera spazio mantenendo i risultati salvati.",
+    "Gradio speichert temporäre Kopien von Uploads und Medienvorschauen auf der Festplatte. Große Videos können den Cache schnell füllen. Alte Kopien zu entfernen schafft Platz und behält gespeicherte Ergebnisse.",
+    "Gradio хранит временные копии загрузок и предпросмотров на диске. Большие видео быстро заполняют кэш. Удаление старых копий освобождает место, сохраняя ваши результаты.",
+    "Gradio 在磁盘上保存上传文件和媒体预览的临时副本。大视频可能很快占满缓存。清除旧副本可释放空间，同时保留已保存的输出。"
+  ],
+  "Answers requests the original model refuses. About 3% slower and slightly less precise.": [
+    "Responde a solicitudes que el modelo original rechaza. Aproximadamente un 3 % más lento y algo menos preciso.",
+    "Respon a sol·licituds que el model original rebutja. Aproximadament un 3 % més lent i una mica menys precís.",
+    "Répond aux demandes refusées par le modèle original. Environ 3 % plus lent et légèrement moins précis.",
+    "Risponde alle richieste rifiutate dal modello originale. Circa il 3% più lento e leggermente meno preciso.",
+    "Beantwortet Anfragen, die das Originalmodell ablehnt. Etwa 3 % langsamer und etwas weniger präzise.",
+    "Отвечает на запросы, которые исходная модель отклоняет. Примерно на 3 % медленнее и немного менее точно.",
+    "回答原始模型拒绝的请求。速度约慢 3%，精度略低。"
+  ],
+  "Copy the system prompt defined by the source model into this field.": [
+    "Copiar en este campo el prompt del sistema definido por el modelo de origen.",
+    "Copia en aquest camp el prompt del sistema definit pel model d'origen.",
+    "Copier dans ce champ le prompt système défini par le modèle source.",
+    "Copia in questo campo il prompt di sistema definito dal modello di origine.",
+    "Den vom Quellmodell definierten System-Prompt in dieses Feld kopieren.",
+    "Скопировать в это поле системный промпт исходной модели.",
+    "将源模型定义的系统提示词复制到此字段。"
   ]
 }
