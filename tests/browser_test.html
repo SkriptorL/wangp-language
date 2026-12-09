@@ -4,9 +4,12 @@
 <h1>WanGP language regression tests</h1>
 <button id="run" translate="no">Run tests</button>
 <pre id="results" translate="no">Ready to run</pre>
+<style>.wangp-progress .progress-model > span{display:inline-block}</style>
 <div id="fixture">
+ <div class="wangp-progress"><span id="model-status" class="progress-model"><span>No</span> <span>Model</span> <span>is</span> <span>Loaded</span></span></div>
  <button id="action" title="Generate">Generate</button>
  <button id="info-icon" title="Generate">i</button>
+ <button id="native-download" title="Descargar" aria-label="Descargar">Descargar</button>
  <div class="wangp-settings-file-actions is-compact"><button id="compact" class="wangp-settings-default">Set Settings as Default</button></div>
  <div class="wangp-lora-download-row"><button id="css-download">Download</button></div>
  <label id="label">Number of Inference Steps</label>
@@ -39,6 +42,7 @@ document.querySelector('#run').onclick = async () => {
   check($('info-icon').textContent==='i','Information icon stays unchanged');
   check(getComputedStyle($('compact'),'::after').content.includes('Guardar predeterminados')&&getComputedStyle($('css-download'),'::after').content.includes('Descargar'),'Native CSS captions translated');
   check(document.documentElement.lang==='es','Document language follows translation');
+  check(getComputedStyle($('model-status').firstElementChild).display==='none'&&getComputedStyle($('model-status'),'::after').content.includes('No hay'),'Translated model status hides original words with host styles');
   check($('info').textContent === 'Categoría', 'Gradio block-info label');
   check($('action').title === 'Generar', 'Tooltip translated');
   check($('prompt').value === 'Generate' && $('input').value === 'Generate', 'Prompt and input values preserved');
@@ -72,6 +76,7 @@ document.querySelector('#run').onclick = async () => {
   check($('prompt').placeholder === 'Introduce la URL del LoRA', 'Dynamic textarea placeholder');
   window.wanGPLanguage.setLanguage('en'); await wait();
   check($('action').textContent === 'Save' && $('action').title === 'Generate', 'Restore latest original and tooltip');
+  check($('native-download').textContent==='Download'&&$('native-download').title==='Download'&&$('native-download').getAttribute('aria-label')==='Download','Restore browser-localized download controls');
   check(clone.textContent === 'Save', 'Restore toolbar clones');
   check(ambiguousClone.textContent==='Save Settings','Restore cloned labels with ambiguous translations');
   check(dynamic.textContent === 'Cancel' && host.shadowRoot.querySelector('button').textContent === 'Generate', 'Restore dynamic and shadow content');
@@ -87,6 +92,7 @@ document.querySelector('#run').onclick = async () => {
   check($('action').textContent==='Save','Disable restores original interface');
   check(getComputedStyle($('compact'),'::after').content.includes('Set Default')&&document.documentElement.lang==='en','Disable restores CSS captions and document language');
   check($('dropdown').value==='Generate'&&!$('dropdown').classList.contains('wl-dropdown-translated'),'Disable restores dropdown presentation');
+  check(getComputedStyle($('model-status').firstElementChild).display==='inline-block'&&!$('model-status').hasAttribute('data-wl-model'),'Disable restores model status without duplicate words');
   window.wanGPLanguage.setEnabled(true);await wait();
   check($('action').textContent==='Guardar','Re-enable remembered language');
   const api=window.wanGPLanguage;
